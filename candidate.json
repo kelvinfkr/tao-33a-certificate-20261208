@@ -1,0 +1,39 @@
+{
+  "problem": "33a",
+  "field": {
+    "degree": 13,
+    "modulus_bits": 8219,
+    "x": 22,
+    "y": 7346,
+    "z": [
+      7762,
+      5527,
+      6159,
+      7970,
+      6984
+    ]
+  },
+  "deg13_place": {
+    "count_used": 1,
+    "residue_extension": "split completely"
+  },
+  "base": "MXX2026 arXiv:2610.33649v2 Theorem 6.1",
+  "genus": 334,
+  "rational_places": 192,
+  "conductor": {
+    "6": 2,
+    "7": 1,
+    "8": 16,
+    "10": 10,
+    "12": 1,
+    "13": 1
+  },
+  "conductor_exponents": 2,
+  "generator_lower": 81,
+  "quadratic_coefficient": 1637,
+  "tau": "81/3274",
+  "negative_value": "-13/6548",
+  "bound": "1572864/4949243",
+  "prior": "65536/206231",
+  "improvement": "19726336/1020687333133"
+}

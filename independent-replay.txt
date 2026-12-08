@@ -1,0 +1,35 @@
+candidate SHA256 = 6d91f9bb538aa46592df4eaf640119274917bf7ec0cdba5259531173b48feaea
+Rabin: modulus=8219, u^(2^13) mod modulus=2, gcd checks={13: 1}
+13-point: A=5935, B=5475, C=258, Frobenius x orbit=[22, 276, 456, 4270, 7224, 1665, 3799, 2520, 1973, 2847, 5366, 248, 5494]
+13-point: h=(1, 22, 276, 5944, 7346), original left=right=[258, 5676, 5872, 6648, 808], normalized w=[5328, 4073, 6591, 4484, 7887], rhs=[4156, 957, 4677, 2336, 3597], traces=[0, 0, 0, 0, 0]
+13-point: 32 distinct residue tuples over a base point of exact degree 13
+H/F2(x): norm(B)=(11)*(137), reduced pole coefficient of C/A^2 at cubic=7, genus=2
+P3: x(t)=(2, 0, 6), y(t)=(4, 1, 0), B(t)=(0, 3, 1)
+P3: reduced t^-1 coefficients by masks 1..31 = [5, 3, 6, 1, 4, 2, 7, 6, 3, 5, 0, 7, 2, 4, 1, 6, 3, 5, 0, 7, 2, 4, 1, 0, 5, 3, 6, 1, 4, 2, 7]
+P3: unramified masks with residue traces = [(11, 0), (19, 1), (24, 1)]
+P7: x(t)=(2, 1, 0), y(t)=(36, 42, 10), B(t)=(0, 6, 35)
+P7: reduced t^-1 coefficients by masks 1..31 = [116, 92, 40, 93, 41, 1, 117, 72, 60, 20, 96, 21, 97, 73, 61, 48, 68, 108, 24, 109, 25, 49, 69, 120, 12, 36, 80, 37, 81, 121, 13]
+P7: unramified masks with residue traces = []
+P3 in k/H: e=8, f=2, places=2, degree=6
+P7 in k/H: e=32, f=1, places=1, degree=7
+k/H: order=32, character conductor degrees={14: 3, 20: 28}, genus=334
+n= 1: modulus=   3, split affine H-points=  4, open k-points= 128, open k-places=128
+n= 2: modulus=   7, split affine H-points=  4, open k-points= 128, open k-places=0
+n= 3: modulus=  11, split affine H-points=  4, open k-points= 128, open k-places=0
+n= 4: modulus=  19, split affine H-points=  4, open k-points= 128, open k-places=0
+n= 5: modulus=  37, split affine H-points=  4, open k-points= 128, open k-places=0
+n= 6: modulus=  67, split affine H-points=  4, open k-points= 128, open k-places=0
+n= 7: modulus= 131, split affine H-points=  4, open k-points= 128, open k-places=0
+n= 8: modulus= 283, split affine H-points=  8, open k-points= 256, open k-places=16
+n=10: modulus=1033, split affine H-points= 34, open k-points=1088, open k-places=96
+n=12: modulus=4105, split affine H-points= 94, open k-points=3008, open k-places=240
+k inventory (lower bound at 13) = {1: 192, 2: 0, 3: 0, 4: 0, 5: 0, 6: 2, 7: 1, 8: 16, 10: 96, 12: 240, 13: 32}
+candidate: sum_n=272, d=81, commutators=1093, coefficient=1637, discriminant=13, tau=81/3274, polynomial=-13/6548
+candidate: mean conductor <= 2221307/4096, denominator <= 4949243/8192, A(2) >= 1572864/4949243 = 0.317798903791953638162442215910594812176327
+paper: sum_n=272, d=81, commutators=1084, coefficient=1628, discriminant=49, tau=81/3256, polynomial=-49/6512
+paper: mean conductor <= 277701/512, denominator <= 618693/1024, A(2) >= 65536/206231 = 0.317779577270148522773006967914620013480030
+red-delete-13: sum_n=259, d=68, commutators=1015, coefficient=1533, discriminant=-1508, tau=34/1533, polynomial=377/1533
+red-delete-13: REJECTED, no negative value on (0,1)
+exact improvement = 19726336/1020687333133 = 0.0000193265218051153894352479959747986962970880
+red-z0-bit: REJECTED, original z equations give [5216, 5676, 5872, 6648, 808] != [258, 5676, 5872, 6648, 808]
+PASS exact replay
